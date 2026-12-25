@@ -1,0 +1,17 @@
+# Exemplo. Ajuste WorkingDirectory, copie para ~/.config/systemd/user/ e rode:
+#   systemctl --user daemon-reload && systemctl --user enable --now jarvis5
+[Unit]
+Description=Jarvis v5 INTELECTO
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/projetos/jarvis-v5-intelecto
+ExecStart=/usr/bin/python3 -m jarvis5 ligar
+Environment=PATH=%h/.local/bin:%h/.npm-global/bin:/usr/local/bin:/usr/bin:/bin
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=30
+MemoryMax=1G
+
+[Install]
+WantedBy=default.target
