@@ -10,7 +10,7 @@ An assistant that takes requests from Telegram or the browser, answers short one
 Telegram  ─┐           ┌─ slash command      → answers without AI
 Panel     ─┼→ CORE ────┼─ CONVERSATION LANE  → the AI thinks, the program executes (guard + approval)
 Terminal  ─┘           └─ JOB LANE           → queue → full Claude Code or Codex
-                            everything in one SQLite → DASHBOARD
+                            everything in one SQLite → PANEL
 ```
 
 ## Before you start
