@@ -10,7 +10,7 @@
 
 Ya pagas Claude o ChatGPT, pero el trabajo solo avanza contigo frente a la pantalla. Jarvis v5 INTELECTO es un asistente gratuito que instalas en tu computadora. Responde preguntas, guarda lo que le contaste y programa recordatorios al instante; el trabajo largo entra en una cola y lo hacen Claude Code o Codex, las IA que modifican archivos y ejecutan programas. Todo aparece en un panel en el navegador, donde apruebas, cancelas, rehaces y programas. Necesitas una computadora con Linux que quede encendida y una de esas suscripciones.
 
-Es la primera versión (5.0.0), todavía sin uso diario. Telegram pasó las pruebas con un servidor de prueba, todavía no con un bot de verdad.
+Es la primera versión (5.0.0), todavía sin uso diario. Telegram pasó las pruebas con un servidor de prueba, todavía no con un bot de verdad. El programa habla portugués: sus pantallas, botones y mensajes no están traducidos. Para aprobar, toca «Sim, pode» (sí, puedes) o escribe «sim», con m; «sí» no vale.
 
 ## 📖 Guía de uso
 

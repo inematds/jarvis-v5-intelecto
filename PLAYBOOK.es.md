@@ -64,7 +64,7 @@ Pedido para tu IA:
 ```text
 Escribe jarvis5/trava.py en Python puro. classificar(comando, area) devuelve livre, aprovar o bloqueado.
 livre es la excepción: programa de una lista corta de lectura, solo con opciones que yo listé, sin ningún carácter
-de shell y solo con rutas dentro de area, siguiendo los accesos directos. Devuelve el argv para ejecutar sin shell.
+de shell y solo con rutas dentro de area, siguiendo los enlaces simbólicos. Devuelve el argv para ejecutar sin shell.
 bloqueado: borrar una carpeta del sistema o personal, formatear el disco, apagar, volverse administrador, descargar y ejecutar.
 Todo lo demás es aprovar. En caso de duda, aprovar. Escribe las pruebas antes, con casos que parecen lectura y no lo son:
 "ls & touch x", "sort -o a b", "cat ../fora", "cat atalho-para-fora".

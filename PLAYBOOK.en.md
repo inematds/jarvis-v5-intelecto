@@ -4,11 +4,11 @@
 
 ## What you will build
 
-An assistant that takes requests from Telegram or the browser, answers short ones right away, queues long ones and lets you govern everything from a dashboard. It runs on your computer, with a Claude Code or Codex subscription.
+An assistant that takes requests from Telegram or the browser, answers short ones right away, queues long ones and lets you govern everything from a panel. It runs on your computer, with a Claude Code or Codex subscription.
 
 ```
 Telegram  ─┐           ┌─ slash command      → answers without AI
-Dashboard ─┼→ CORE ────┼─ CONVERSATION LANE  → the AI thinks, the program executes (guard + approval)
+Panel     ─┼→ CORE ────┼─ CONVERSATION LANE  → the AI thinks, the program executes (guard + approval)
 Terminal  ─┘           └─ JOB LANE           → queue → full Claude Code or Codex
                             everything in one SQLite → DASHBOARD
 ```
@@ -150,7 +150,7 @@ Three rules that prevent most defects:
 
 Check: `python3 -m unittest tests.test_cota tests.test_nucleo tests.test_trabalhos tests.test_telegram` → `Ran 101 tests` and `OK`
 
-## Step 7. The dashboard 🤖
+## Step 7. The panel 🤖
 
 Goal: govern from the browser. Files: `painel/`, `cli.py`, `demo.py`, `__main__.py`, `tests/test_painel.py`, `testar.sh`.
 
@@ -162,7 +162,7 @@ Check: `./testar.sh` → six lines starting with `ok`. Then, `python3 -m jarvis5
 
 ```bash
 python3 -m jarvis5 verificar     # checks login and installation, without calling a model
-python3 -m jarvis5 ligar         # shows the dashboard password the first time
+python3 -m jarvis5 ligar         # shows the panel password the first time
 ```
 
 Check: ask "what day is it today?" on the Conversa screen.
@@ -175,7 +175,7 @@ The routines belong to the assistant itself: they do not need cron. To have it s
 
 - status: `systemctl --user status jarvis5`
 - service log: `journalctl --user -u jarvis5 -n 50`
-- what happened inside: the dashboard's Registro screen
+- what happened inside: the panel's Registro screen
 - stop: the Parar tudo button, `/parar` in the chat or `systemctl --user stop jarvis5`
 
 ## When things go wrong
@@ -183,7 +183,7 @@ The routines belong to the assistant itself: they do not need cron. To have it s
 | Symptom | What to do |
 |---|---|
 | The request fails when the quota runs out, instead of waiting | The CLI's message changed. Save the real refusal in `tests/test_cota.py` and adjust `cota.py`. |
-| The dashboard shows `[object HTMLElement]` | A list was not flattened when building the screen. Run `tests/navegador/rodar.sh`. |
+| The panel shows `[object HTMLElement]` | A list was not flattened when building the screen. Run `tests/navegador/rodar.sh`. |
 | The bot stopped with "outro programa usa este mesmo bot" | Two programs with the same token. Create a bot just for this one. |
 | Codex says it has no internet | That is the `padrao` mode. See the measured table in the README. |
 | "migração mudou depois de aplicada" | Do not edit a table that already exists: add another migration in `banco.py`. |
